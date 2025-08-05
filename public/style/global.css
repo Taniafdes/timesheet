@@ -1,0 +1,20 @@
+body {
+    background-color: #fff !important;
+}
+.content-wrapper {
+    /* background-color: #fff !important; */
+}
+
+.tool_tip {
+    cursor: pointer;
+}
+
+.tool_tip .ant-tooltip-inner {
+    color: #000 !important; 
+    background: #fff;
+    width: 84px;
+    text-align: center;
+}
+.tool_tip .ant-tooltip-placement-bottom{
+    padding-top: 0px !important;
+}

@@ -1,0 +1,27 @@
+{
+  "name": "timesheet_app",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
+  "repository": {
+    "type": "git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@ant-design/icons": "^6.0.0",
+    "antd": "^4.24.16",
+    "bootstrap": "^5.3.7",
+    "next": "^15.4.4",
+    "next-auth": "^4.24.11",
+    "react": "^19.1.0",
+    "react-bootstrap": "^2.10.10"
+  }
+}

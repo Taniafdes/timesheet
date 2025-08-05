@@ -1,0 +1,137 @@
+.list_v {
+    margin-top: 40px;
+    padding: 30px;
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.1);
+    border: 1px solid #ececec;
+}
+
+.listView {
+    height: 100vh;
+
+}
+
+.header {
+    display: flex;
+    flex-direction: row;
+    /* gap: 522px; */
+    justify-content: space-between;
+    width: 100%;
+}
+
+.para {
+    width: 100%;
+}
+
+.rank {
+    width: 30%;
+
+}
+
+.rank :global(.ant-progress-line) {
+    position: relative;
+}
+
+.rank p {
+    text-align: center;
+    margin-bottom: 0px;
+}
+
+.para :global(.ant-progress-bg) {
+    background-color: #ffb618;
+}
+
+.timeline_flex {
+    display: flex;
+    flex-direction: row;
+}
+
+.times {
+    width: 10%;
+    font-weight: bold;
+}
+
+.task {
+    display: flex;
+    width: 100%;
+    padding: 5px 18px;
+    border: 1px solid #f1f1f1;
+    border-radius: 8px;
+    flex-direction: row;
+    gap: 10px;
+    align-content: space-between;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+
+.task p {
+    margin-bottom: 0px;
+}
+
+.time_task {
+    display: flex;
+    justify-content: row;
+    gap: 10px;
+}
+
+.pro_new {
+    padding: 3px 6px;
+    background-color: #E1EFFE;
+    color: #1E429F;
+    font-size: 12px;
+    font-weight: 500;
+    border-radius: 4px;
+}
+
+.add_new {
+    display: flex;
+    margin-bottom: 10px;
+    width: 100%;
+    padding: 5px 18px;
+    border: 1px solid #f1f1f1;
+    border-radius: 8px;
+    flex-direction: row;
+    gap: 10px;
+    justify-content: center;
+    color: gray;
+}
+
+.add_new i {
+    align-items: center;
+    vertical-align: middle;
+    justify-content: center;
+    display: flex;
+    color: gray;
+    font-size: 13px;
+}
+
+.add_array {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    gap: 10px;
+    cursor: pointer;
+}
+
+.time_date,
+.hours,
+.add_new p {
+    color: gray;
+}
+
+.icon_style i {
+    color: gray;
+}
+
+.add_new:hover {
+    background-color: #E1EFFE;
+    border: 2px dotted #1E429F;
+    color: #1E429F;
+    transition: 0.2 ease;
+}
+
+.add_new:hover i {
+    color: #1E429F;
+    font-weight: bold;
+}

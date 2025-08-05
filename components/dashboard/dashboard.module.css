@@ -1,0 +1,31 @@
+.dashboard {
+    height: 100vh;
+}
+
+.table_dash {
+    margin-top: 40px;
+    padding: 30px;
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.1);
+    border: 1px solid #ececec;
+}
+
+.table_dash :global(.ant-table-container) {
+    border-radius: 8px;
+    overflow: hidden;
+    border: 2px solid #f4f4f4;
+}
+
+.table_dash :global(.ant-table-thead > tr > th) {
+    padding: 12px 12px;
+}
+
+.table_dash :global(.ant-table-thead > tr > th) {
+    position: relative;
+    color: #6B7280;
+}
+
+.first_column_bg {
+    background-color: #fafafa;
+}
